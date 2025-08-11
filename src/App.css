@@ -3,8 +3,13 @@
 }
 
 .App-logo {
-  height: 40vmin;
+  height: 10vmin;
   pointer-events: none;
+}
+
+.subTitle{
+  color: red;
+  font-weight: bold;
 }
 
 @media (prefers-reduced-motion: no-preference) {
