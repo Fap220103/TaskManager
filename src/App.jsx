@@ -14,6 +14,7 @@ import SearchComparison from './pages/Transition';
 import Antd from './pages/Antd';
 import ToDo from './pages/ToDo';
 import Practice1 from './pages/Practice1';
+import SelectOption from './pages/SelectOption';
 function App() {
   return (
 
@@ -37,6 +38,7 @@ function App() {
       {/* <Antd></Antd> */}
       {/* <ToDo></ToDo> */}
       <Practice1></Practice1>
+      {/* <SelectOption></SelectOption> */}
     </div>
   );
 }

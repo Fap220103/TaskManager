@@ -6,14 +6,22 @@ const Antd = () => {
   const onFinish = (values) => {
     console.log('Form values:', values);
   }
+  const handleOk = () =>{
+    setIsOpen(false);
+    console.log('success modal');
+  }
+  const handleCancel = () => {
+    setIsOpen(false);
+    console.log('fail modal');
+  }
   return (
     <div>
       <Button type="primary" onClick={() => setIsOpen(true)}>Open Modal</Button>
       <Modal
         title="Thông báo"
         open={isOpen}
-        onOk={() => setIsOpen(false)}
-        onCancel={() => setIsOpen(false)}
+        onOk={handleOk}
+        onCancel={handleCancel}
       >
         <p>Chào mừng bạn đến với Ant Design</p>
       </Modal>
